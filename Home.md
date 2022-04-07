@@ -1,7 +1,5 @@
 Welcome to the LaravelWithoutProtection wiki!
 
-Welcome to the LaravelWithoutProtection wiki!
-
 This repository shows some of the most common hacking techniques. This project was developed in PHP - Framework Laravel. 
 
 These are the hacking techniques applied:
