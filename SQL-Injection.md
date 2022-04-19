@@ -32,7 +32,7 @@ _1b. Expand "**blog_laravel.**"_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/kGHvJgP/sqlinjectionunprotected2.png" alt="sqlinjectionunprotected2" border="0"></a>
 
-_**The table "posts" had been changed to "hacked".**_
+_**The table "posts" has been changed to "hacked".**_
 
 _2. Click on "**hacked**" table._
 
