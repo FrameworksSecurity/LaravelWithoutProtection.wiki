@@ -32,7 +32,7 @@ _1b. Expand "**blog_laravel.**"_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/kGHvJgP/sqlinjectionunprotected2.png" alt="sqlinjectionunprotected2" border="0"></a>
 
-_**The table "posts" had been changed to "hacked"**_
+_**The table "posts" had been changed to "hacked".**_
 
 _2. Click on "**hacked**" table._
 
@@ -52,7 +52,7 @@ _2. Click on "**hacked**" table._
 
 <a href="https://ibb.co/xz6HxBZ"><img src="https://i.ibb.co/gtJVkfY/sqlinjectionunprotected6.png" alt="sqlinjectionunprotected6" border="0"></a>
 
-_Now you had fixed the problem with the table name, check the database "**blog_laravel**" or go to "http://127.0.0.1:8000/posts"_
+_Now you had fixed the problem with the table name, check the database "**blog_laravel**" or go to "http://127.0.0.1:8000/posts"._
 
 
 ## SQL Injection Vulnerability
