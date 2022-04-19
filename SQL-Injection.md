@@ -1,4 +1,4 @@
-_In this section, you will learn how to hack a Database using malicious SQL Query._
+_In this section, you will learn how to hack a Database through a post-type application by using malicious SQL Query._
 
 ## Execution
 
@@ -16,11 +16,11 @@ _In this section, you will learn how to hack a Database using malicious SQL Quer
 
 <a href="https://ibb.co/6H5NxZG"><img src="https://i.ibb.co/8rVXpBG/sqlinjection1.png" alt="sqlinjection1" border="0"></a>
 
-5. Click on "Submit"
+5. Click on "Submit".
 
-<a href="https://ibb.co/vPcq8Lr"><img src="https://i.ibb.co/yyNPJgM/sqlinjection2.png" alt="sqlinjection2" border="0"></a>
+<a href="https://ibb.co/HKvDjGd"><img src="https://i.ibb.co/XWBZqF8/sqlinjectionunprotected1.png" alt="sqlinjectionunprotected1" border="0"></a>
 
-As you can see, the data was saved successfully, even though you have entered a SQL query, the Web Application is protected against any query inserted in the Web Application' Database.
+As you can see, there was an error in saving the data because the Web Application has shown that table "**posts**" doesn't exist because you had entered a SQL query to change the "posts" name to "hacked", this is a big and risky problem because the information was saved there before, by entering that SQL query you had made unable to save information from POSTS section. If you try to refresh the page, you will see the same error "**A table was not found**".
 
 ## Checking Database
 
@@ -30,13 +30,30 @@ _1a. Expand "**blog.**"_
 
 _1b. Expand "**blog_laravel.**"_
 
-_1c. Click on "**posts.**"_
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/kGHvJgP/sqlinjectionunprotected2.png" alt="sqlinjectionunprotected2" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/7zFvk37/xss4.jpg" alt="xss4" border="0"></a>
+_**The table "posts" had been changed to "hacked"**_
 
-<a href="https://ibb.co/ScmXTF0"><img src="https://i.ibb.co/T10BX9R/sqlinjection3.png" alt="sqlinjection3" border="0"></a>
+_2. Click on "**hacked**" table._
 
-**_With this project, you avoided a SQL query being executed in the Database making issues like data erasing, data leaking, etc._**
+<a href="https://ibb.co/HF0PDC2"><img src="https://i.ibb.co/PmRWZMY/sqlinjectionunprotected3.png" alt="sqlinjectionunprotected3" border="0"></a>
+
+**_You just see the data is almost empty except for the title, which means that the SQL query that you had sent from the form was executed and altered the database structure. Now it's time to change the name manually._**
+
+3. Click on the "Operations" tab.
+
+<a href="https://ibb.co/VgXtTWp"><img src="https://i.ibb.co/QPsfMFj/sqlinjectionunprotected4.png" alt="sqlinjectionunprotected4" border="0"></a>
+
+4. Scroll down until you see "**Table Options**".
+
+<a href="https://ibb.co/VLZYMBs"><img src="https://i.ibb.co/tHtpYC9/sqlinjectionunprotected5.png" alt="sqlinjectionunprotected5" border="0"></a>
+
+5. Change the name "hacked" to "**posts**" and click on the "Go" button.
+
+<a href="https://ibb.co/xz6HxBZ"><img src="https://i.ibb.co/gtJVkfY/sqlinjectionunprotected6.png" alt="sqlinjectionunprotected6" border="0"></a>
+
+_Now you had fixed the problem with the table name, check the database "**blog_laravel**" or go to "http://127.0.0.1:8000/posts"_
+
 
 ## Applied Code to Protection
 
