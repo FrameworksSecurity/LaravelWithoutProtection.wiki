@@ -57,6 +57,6 @@ _Now you had fixed the problem with the table name, check the database "**blog_l
 
 ## SQL Injection Vulnerability
 
-Laravel offers eloquent when it comes to Database management. In this case, we are using [Raw Expressions](https://laravel.com/docs/9.x/queries#raw-expressions) to save data, so it's necessary to be extremely careful by using raw expressions to avoid creating SQL injection vulnerabilities. you can check it on [app-> Http-> Controllers-> PostController.php (Line 36)](https://github.com/FrameworksSecurity/LaravelWithProtection/blob/master/app/Http/Controllers/PostController.php).
+Laravel offers eloquent when it comes to Database management. In this case, we are using [Raw Expressions](https://laravel.com/docs/9.x/queries#raw-expressions) to save data, so it's necessary to be extremely careful by using raw expressions to avoid creating SQL injection vulnerabilities. you can check it on [app-> Http-> Controllers-> PostController.php (Line 36)](https://github.com/FrameworksSecurity/LaravelWithoutProtection/blob/master/app/Http/Controllers/PostController.php).
 
 <a href="https://ibb.co/2qcB0R2"><img src="https://i.ibb.co/y0gJmKT/sqlinjectionunprotected7.png" alt="sqlinjectionunprotected7" border="0"></a>
