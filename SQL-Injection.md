@@ -59,4 +59,4 @@ _Now you had fixed the problem with the table name, check the database "**blog_l
 
 This Web Application is protected against SQL Injection by using [Eloquent](https://laravel.com/docs/9.x/eloquent), an ORM (object-relational mapper) that makes it enjoyable to interact with your database. you can check it on [app-> Http-> Controllers-> PostController.php (Line 33)](https://github.com/FrameworksSecurity/LaravelWithProtection/blob/master/app/Http/Controllers/PostController.php).
 
-<a href="https://ibb.co/ncT73Vv"><img src="https://i.ibb.co/C7qbJXZ/sqlinjection4.png" alt="sqlinjection4" border="0"></a>
+<a href="https://ibb.co/bHW8LxT"><img src="https://i.ibb.co/dbWz6SF/sqlinjectionunprotected7.png" alt="sqlinjectionunprotected7" border="0"></a>
