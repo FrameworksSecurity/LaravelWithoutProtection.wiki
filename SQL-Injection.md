@@ -55,7 +55,7 @@ _2. Click on "**hacked**" table._
 _Now you had fixed the problem with the table name, check the database "**blog_laravel**" or go to "http://127.0.0.1:8000/posts"_
 
 
-## Applied Code to Protection
+## SQL Injection Vulnerability
 
 This Web Application is protected against SQL Injection by using [Eloquent](https://laravel.com/docs/9.x/eloquent), an ORM (object-relational mapper) that makes it enjoyable to interact with your database. you can check it on [app-> Http-> Controllers-> PostController.php (Line 33)](https://github.com/FrameworksSecurity/LaravelWithProtection/blob/master/app/Http/Controllers/PostController.php).
 
