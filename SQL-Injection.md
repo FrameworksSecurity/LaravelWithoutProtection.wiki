@@ -38,7 +38,7 @@ _2. Click on "**hacked**" table._
 
 <a href="https://ibb.co/HF0PDC2"><img src="https://i.ibb.co/PmRWZMY/sqlinjectionunprotected3.png" alt="sqlinjectionunprotected3" border="0"></a>
 
-**_You just see the data is almost empty except for the title, which means that the SQL query that you had sent from the form was executed and altered the database structure. Now it's time to change the name manually._**
+**_You just see the data is almost empty except for the title, which means that the SQL query that you had sent from the form was executed and altered the database structure. Now it's time to change the table name manually._**
 
 3. Click on the "Operations" tab.
 
