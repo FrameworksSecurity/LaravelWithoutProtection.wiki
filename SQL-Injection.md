@@ -6,7 +6,7 @@ _In this section, you will learn how to hack a Database through a post-type appl
 
 2. Copy this link on your browser: _http://127.0.0.1:8000_ (Refresh if you're already on this page).
 
-3. Click on the **posts section** or "**POSTS**" tab.
+3. Click on the **posts section** or the "**POSTS**" tab.
 
 <a href="https://ibb.co/NWybWKt"><img src="https://i.ibb.co/kqSvqX5/pageIni.jpg" alt="pageIni" border="0"></a>
 
