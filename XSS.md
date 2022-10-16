@@ -16,7 +16,7 @@ _In this section, you're going to learn how to hack the posts application (MVCBl
 
 _This script will execute a Pop-Up with the message "**Hi, Lack of Security.**"_
 
-<a href="https://ibb.co/YfTB7jF"><img src="https://i.ibb.co/c2XhcTS/xss1.jpg" alt="xss1" border="0"></a>
+<a href="https://ibb.co/SyGT41k"><img src="https://i.ibb.co/C8Dd3Xj/XSS-Nuevo.jpg" alt="XSS-Nuevo" border="0"></a>
 
 5. Save by clicking on _"**Submit**"._
 
